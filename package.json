@@ -1,0 +1,67 @@
+{
+  "name": "enterprise-etl-data-pipeline",
+  "version": "1.0.0",
+  "description": "Enterprise-grade ETL Data Pipeline with Node.js - Multi-source extraction, transformation, validation, and database loading with monitoring dashboard",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest --coverage",
+    "test:watch": "jest --watch",
+    "lint": "eslint src/**/*.js",
+    "lint:fix": "eslint src/**/*.js --fix",
+    "pipeline:run": "node src/pipeline/orchestrator.js",
+    "pipeline:schedule": "node src/pipeline/scheduler.js",
+    "web:server": "node src/web/server.js"
+  },
+  "keywords": [
+    "etl",
+    "data-pipeline",
+    "extract",
+    "transform",
+    "load",
+    "nodejs",
+    "data-engineering",
+    "data-integration",
+    "mongodb",
+    "postgresql",
+    "express",
+    "csv-parser",
+    "api-integration"
+  ],
+  "author": "Surya Boggiti",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "express": "^4.18.2",
+    "csv-parser": "^3.0.0",
+    "mongodb": "^6.3.0",
+    "pg": "^8.11.3",
+    "dotenv": "^16.3.1",
+    "winston": "^3.11.0",
+    "node-cron": "^3.0.3",
+    "lodash": "^4.17.21",
+    "date-fns": "^3.0.6",
+    "joi": "^17.11.0",
+    "uuid": "^9.0.1",
+    "fast-csv": "^5.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "jest": "^29.7.0",
+    "eslint": "^8.55.0",
+    "supertest": "^6.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/suryaethan/enterprise-etl-data-pipeline.git"
+  },
+  "bugs": {
+    "url": "https://github.com/suryaethan/enterprise-etl-data-pipeline/issues"
+  },
+  "homepage": "https://github.com/suryaethan/enterprise-etl-data-pipeline#readme"
+}
